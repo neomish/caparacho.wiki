@@ -1,4 +1,4 @@
-# ¡Bienvenid@ al wiki del caparacho!
+# ¡Bienvenid@ al wiki del Caparacho!
 ***
 ![Logo Carapacho](https://raw.githubusercontent.com/neomish/caparacho/master/caparacho.png "Carapacho")
 
